@@ -1,0 +1,1 @@
+{"name":"Roste","short_name":"Roste","description":"Haz una foto a tu plato y que te juzguen.","start_url":"/","display":"standalone","orientation":"portrait","background_color":"#F4F3EF","theme_color":"#F4F3EF","lang":"es","icons":[{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
